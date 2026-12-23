@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+
+# Datasets (reproduced via scripts/download_data.py)
+data/raw/
+data/processed/
+
+# Keep small synthetic test set and trained artifacts
+!data/india_test_set.csv

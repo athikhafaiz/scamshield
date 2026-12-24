@@ -1,0 +1,45 @@
+{
+  "sms_stats": {
+    "total_rows": 5572,
+    "duplicates_found": 415,
+    "rows_after": 5157,
+    "spam_rate": 0.1245
+  },
+  "sms_train_rows": 4125,
+  "sms_test_rows": 1032,
+  "url_train_rows": 32000,
+  "url_test_rows": 8000,
+  "tranco_domains_loaded": 100000,
+  "url_feature_cols": [
+    "url_len",
+    "host_len",
+    "path_len",
+    "query_len",
+    "dot_count",
+    "hyphen_count",
+    "slash_count",
+    "digit_count",
+    "digit_ratio",
+    "special_char_count",
+    "has_at_symbol",
+    "has_https",
+    "has_ip_host",
+    "subdomain_depth",
+    "is_suspicious_tld",
+    "is_shortener",
+    "brand_in_subdomain",
+    "brand_in_path",
+    "url_entropy",
+    "host_entropy",
+    "in_tranco_top"
+  ],
+  "basic_url_cols": [
+    "url_len",
+    "host_len",
+    "path_len",
+    "query_len",
+    "dot_count",
+    "hyphen_count",
+    "slash_count"
+  ]
+}

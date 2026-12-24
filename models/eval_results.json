@@ -1,0 +1,90 @@
+{
+  "sms_uci_dedup": {
+    "Rule-Based Baseline": {
+      "pr_auc": 0.5529,
+      "fpr_at_95_recall": 1.0,
+      "recall_at_05": 0.1875,
+      "fpr_at_05": 0.0
+    },
+    "TF-IDF + LogReg Baseline": {
+      "pr_auc": 0.97,
+      "fpr_at_95_recall": 0.0221,
+      "recall_at_05": 0.9297,
+      "fpr_at_05": 0.0188
+    },
+    "Word+Char TF-IDF + Calibrated LGBM": {
+      "pr_auc": 0.9906,
+      "fpr_at_95_recall": 0.0022,
+      "recall_at_05": 0.9375,
+      "fpr_at_05": 0.0022
+    }
+  },
+  "url_phiusiil_preclick": {
+    "Rule-Based Baseline": {
+      "pr_auc": 0.5681,
+      "fpr_at_95_recall": 1.0,
+      "recall_at_05": 0.0143,
+      "fpr_at_05": 0.0
+    },
+    "Basic Features + LogReg Baseline": {
+      "pr_auc": 0.9873,
+      "fpr_at_95_recall": 0.019,
+      "recall_at_05": 0.6915,
+      "fpr_at_05": 0.01
+    },
+    "Full Pre-Click + Tranco + Calibrated LGBM": {
+      "pr_auc": 0.9984,
+      "fpr_at_95_recall": 0.0,
+      "recall_at_05": 0.993,
+      "fpr_at_05": 0.0
+    }
+  },
+  "leakage_demo": {
+    "duplicates_in_raw": 415,
+    "exact_test_overlap_in_naive_split": 119,
+    "naive_split_logreg": {
+      "pr_auc": 0.9784,
+      "fpr_at_95_recall": 0.0114,
+      "recall_at_05": 0.9463,
+      "fpr_at_05": 0.0093
+    },
+    "clean_split_logreg": {
+      "pr_auc": 0.9728,
+      "fpr_at_95_recall": 0.0232,
+      "recall_at_05": 0.9297,
+      "fpr_at_05": 0.0166
+    }
+  },
+  "india_synthetic": {
+    "Rule-Based Baseline": {
+      "pr_auc": 0.9603,
+      "fpr_at_95_recall": 0.25,
+      "recall_at_05": 0.65,
+      "fpr_at_05": 0.0167
+    },
+    "SMS-Only LGBM (Ablation)": {
+      "pr_auc": 0.6196,
+      "fpr_at_95_recall": 0.6667,
+      "recall_at_05": 0.4333,
+      "fpr_at_05": 0.3167
+    },
+    "Combined SMS+URL LGBM": {
+      "pr_auc": 0.8999,
+      "fpr_at_95_recall": 0.5,
+      "recall_at_05": 0.8833,
+      "fpr_at_05": 0.35
+    },
+    "genuine_bank_otp_fpr_at_05": {
+      "Rule-Based Baseline": 0.025,
+      "SMS-Only LGBM": 0.475,
+      "Combined SMS+URL LGBM": 0.475
+    }
+  },
+  "adversarial": {
+    "clean_india_scams_recall_at_05": 0.8833,
+    "homoglyph_scams_recall_at_05": 0.8,
+    "odd_spacing_scams_recall_at_05": 0.8667,
+    "hinglish_scams_count": 5,
+    "hinglish_scams_recall_at_05": 1.0
+  }
+}
